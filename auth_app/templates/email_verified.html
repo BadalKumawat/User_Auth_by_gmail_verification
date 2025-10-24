@@ -1,0 +1,9 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<div class="container text-center mt-5">
+  <h2>Your Email has been Verified! 🎉</h2>
+  <p class="lead">Congratulations, your account is now active.</p>
+  <a href="{% url 'login' %}" class="btn btn-success btn-lg">Click Here to Login</a>
+</div>
+{% endblock %}

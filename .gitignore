@@ -1,0 +1,18 @@
+# Database
+db.sqlite3
+
+# Virtual Environment
+project03_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secret environment variables file
+.env
+
+# IDE files
+.vscode/
+.idea/
